@@ -52,8 +52,8 @@ which produced the minimum execution cost.
 ________________________________________
 Screenshots
 Experimental Results
- 
- 
+ <img width="1029" height="592" alt="image" src="https://github.com/user-attachments/assets/d4d49289-9f35-43ac-8ed2-4a799c7cd198" />
+ <img width="1020" height="587" alt="image" src="https://github.com/user-attachments/assets/e08b0353-f671-422f-b2aa-617845406f14" />
 ________________________________________
 How to Run
 Start worker nodes:
